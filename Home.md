@@ -7,3 +7,12 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
 - content
   - homepage: challenges + responses (+ welcome modal)
   - account: your challenges/responses
+- database
+  - user
+    - name/password/email
+    - id list for videos
+  - challenge
+    - title + description
+    - response videos
+  - videos
+    - in filesystem folder
