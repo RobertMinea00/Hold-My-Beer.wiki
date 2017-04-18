@@ -10,12 +10,13 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
   - account: your challenges/responses
 - database
   - user
-    - name/password/email
+    - name/password/email/avatar
     - id list for videos
   - challenge
     - title + description
     - response videos
     - comment thread
+  - user avatar
   - videos
     - vote count
     - in filesystem folder
