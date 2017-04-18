@@ -1,1 +1,5 @@
-Welcome to the Hold-My-Beer wiki!
+TODO list:
+- navbar
+  - logo
+  - title
+  - my account/login
