@@ -3,7 +3,7 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
 - navbar
   - logo
   - title
-  - my account/login
+  - my account(nickname)/login
 - content
   - homepage: challenges + responses (+ welcome modal)
   - account: your challenges/responses
