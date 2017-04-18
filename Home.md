@@ -5,5 +5,5 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
   - title
   - my account/login
 - content
-  - homepage: challenges + responses
+  - homepage: challenges + responses (+ welcome modal)
   - account: your challenges/responses
