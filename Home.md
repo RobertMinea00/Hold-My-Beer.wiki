@@ -1,4 +1,4 @@
-TODO list:
+TODO list:  
 https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
 - navbar
   - logo
