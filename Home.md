@@ -1,26 +1,26 @@
 TODO list:  
 https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
-- navbar
-  - logo
-  - title
-  - my account(nickname)/login
-  - upload
-- content
-  - homepage: challenges + responses (+ welcome modal)
-  - account: your challenges/responses
-- database
-  - user
-    - name/password/email/avatar
-    - id list for videos
-  - challenge
-    - title + description
-    - response videos
-    - comment thread
-  - user avatar
-  - videos
-    - vote count
-    - in filesystem folder
-  - comment
-    - user
-    - content
-    - vote count
+- [ ] navbar
+  - [ ] logo
+  - [ ] title
+  - [ ] my account(nickname)/login
+  - [ ] upload
+- [ ] content
+  - [ ] homepage: challenges + responses ([ ] + welcome modal)
+  - [ ] account: your challenges/responses
+- [ ] database
+  - [ ] user
+    - [ ] name/password/email/avatar
+    - [ ] id list for videos
+  - [ ] challenge
+    - [ ] title + description
+    - [ ] response videos
+    - [ ] comment thread
+  - [ ] user avatar
+  - [ ] videos
+    - [ ] vote count
+    - [ ] in filesystem folder
+  - [ ] comment
+    - [ ] user
+    - [ ] content
+    - [ ] vote count
