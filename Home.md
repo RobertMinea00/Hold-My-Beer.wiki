@@ -4,6 +4,5 @@ TODO list:
   - title
   - my account/login
 - content
-  - homepage: challenge responses
+  - homepage: challenges + responses
   - account: your challenges/responses
-  - global challenges
