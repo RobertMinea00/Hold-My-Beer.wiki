@@ -14,5 +14,9 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
   - challenge
     - title + description
     - response videos
+    - comment thread
   - videos
     - in filesystem folder
+  - comment
+    - user
+    - content
