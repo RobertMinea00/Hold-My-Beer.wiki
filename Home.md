@@ -7,6 +7,7 @@ https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.we
   - [ ] my account(nickname)/login
   - [ ] upload
 - [ ] content
+  - [x] log in/register page
   - [ ] homepage: challenges + responses ([ ] + welcome modal)
   - [ ] account: your challenges/responses
 - [ ] database
