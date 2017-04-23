@@ -14,8 +14,10 @@ TODO list:
 - [ ] database
   - [ ] user
     - [x] name/password/email/avatar
-    - [ ] sessions
     - [ ] id list for videos
+  - [ ] sessions
+    - [x] database support
+    - [ ] app level support
   - [ ] challenge
     - [ ] title + description
     - [ ] response videos
