@@ -9,7 +9,8 @@ TODO list:
 - [ ] content
   - [x] log in/register page
   - [ ] search result page
-  - [ ] homepage: challenges + responses ([ ] + welcome modal)
+  - [ ] homepage: challenges + responses
+    - [ ] welcome modal
   - [ ] account: your challenges/responses
 - [ ] user
   - [x] name (not unique)
