@@ -13,7 +13,7 @@ TODO list:
   - [ ] account: your challenges/responses
 - [ ] database
   - [ ] user
-    - [ ] name/password/email/avatar
+    - [x] name/password/email/avatar
     - [ ] id list for videos
   - [ ] challenge
     - [ ] title + description
