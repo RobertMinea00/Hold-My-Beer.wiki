@@ -20,7 +20,7 @@ TODO list:
   - [x] password (bcrypt hash)
   - [ ] avatar
   - [ ] id list for videos
-- [ ] sessions
+- [ ] persistent user sessions
   - [x] database support
   - [ ] app level support
 - [ ] challenge
