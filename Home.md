@@ -1,5 +1,5 @@
-- [x] TODO list:  
-https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
+TODO list:  
+- [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
 - [x] planning
 - [x] navbar
   - [x] logo
