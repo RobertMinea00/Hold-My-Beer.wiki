@@ -11,22 +11,36 @@ TODO list:
   - [ ] search result page
   - [ ] homepage: challenges + responses ([ ] + welcome modal)
   - [ ] account: your challenges/responses
-- [ ] database
-  - [ ] user
-    - [x] name/password/email/avatar
-    - [ ] id list for videos
-  - [ ] sessions
-    - [x] database support
-    - [ ] app level support
-  - [ ] challenge
-    - [ ] title + description
-    - [ ] response videos
-    - [ ] comment thread
-  - [ ] user avatar
-  - [ ] videos
-    - [ ] vote count
-    - [ ] in filesystem folder
-  - [ ] comment
-    - [ ] user
-    - [ ] content
-    - [ ] vote count
+- [ ] user
+  - [x] name (not unique)
+  - [x] email (unique)
+  - [x] password (bcrypt hash)
+  - [ ] avatar
+  - [ ] id list for videos
+- [ ] sessions
+  - [x] database support
+  - [ ] app level support
+- [ ] challenge
+  - [ ] title + description
+  - [ ] response video ids
+  - [ ] comment thread
+- [ ] videos
+  - [ ] id
+  - [ ] vote count
+- [ ] comment
+  - [ ] author
+  - [ ] content
+  - [ ] vote count
+- [ ] avatar
+  - [ ] id (md5 hash of file)
+- [ ] storage
+  - [ ] postgres
+    - [x] users
+    - [x] user sessions
+    - [ ] video ids
+    - [ ] avatar ids
+    - [ ] challenges
+    - [ ] comments
+  - [ ] filesystem
+    - [ ] videos
+    - [ ] avatars
