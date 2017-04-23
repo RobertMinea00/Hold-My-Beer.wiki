@@ -14,7 +14,7 @@ TODO list:
 - [ ] database
   - [ ] user
     - [x] name/password/email/avatar
-    - [-] sessions
+    - [ ] sessions
     - [ ] id list for videos
   - [ ] challenge
     - [ ] title + description
