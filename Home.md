@@ -15,7 +15,7 @@ TODO list:
     - [ ] welcome modal
   - [ ] account: your challenges/responses
 - [ ] user
-  - [x] name (not unique)
+  - [x] name (unique)
   - [x] email (unique)
   - [x] password (bcrypt hash)
   - [x] avatar (md5 hash)
