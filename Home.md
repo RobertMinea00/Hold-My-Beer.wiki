@@ -18,7 +18,7 @@ TODO list:
   - [x] name (not unique)
   - [x] email (unique)
   - [x] password (bcrypt hash)
-  - [ ] avatar
+  - [x] avatar (md5 hash)
   - [ ] id list for videos
 - [ ] persistent user sessions
   - [x] database support
