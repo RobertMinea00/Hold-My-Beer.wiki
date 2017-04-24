@@ -4,7 +4,7 @@ TODO list:
 - [x] navbar
   - [x] logo
   - [x] title
-  - [ ] my account(nickname)
+  - [x] my account(nickname)
   - [x] login/register link
   - [x] search bar
   - [ ] upload
