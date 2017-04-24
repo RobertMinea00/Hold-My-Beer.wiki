@@ -20,9 +20,9 @@ TODO list:
   - [x] password (bcrypt hash)
   - [x] avatar (md5 hash)
   - [ ] id list for videos
-- [ ] persistent user sessions
+- [x] persistent user sessions
   - [x] database support
-  - [ ] app level support
+  - [x] app level support
 - [ ] challenge
   - [ ] title + description
   - [ ] response video ids
