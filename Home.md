@@ -41,9 +41,10 @@ TODO list:
   - [x] creation time
   - [ ] comment thread
 - [ ] videos
-  - [ ] id
-  - [ ] upvotes
-  - [ ] downvotes
+  - [x] author id
+  - [x] upvotes
+  - [x] downvotes
+  - [x] creation time
   - [ ] comment thread
 - [ ] comment
   - [ ] author
