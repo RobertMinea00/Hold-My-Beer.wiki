@@ -20,6 +20,8 @@ TODO list:
     - [ ] settings
     - [ ] meta
   - [ ] users page
+    - [ ] user challenges/responses
+    - [ ] meta (limited)
 - [ ] user
   - [x] name (unique)
   - [x] email (unique)
