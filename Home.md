@@ -11,9 +11,14 @@ TODO list:
 - [ ] content
   - [x] log in/register page
   - [ ] search result page
-  - [ ] homepage: challenges + responses
+  - [ ] homepage
+    - [ ] challenges
+    - [ ] videos
     - [ ] welcome modal
-  - [ ] account: your challenges/responses
+  - [ ] account
+    - [ ] own challenges/responses
+    - [ ] settings
+    - [ ] meta
   - [ ] users page
 - [ ] user
   - [x] name (unique)
