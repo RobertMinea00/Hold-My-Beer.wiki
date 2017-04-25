@@ -48,7 +48,8 @@ TODO list:
 - [ ] comment
   - [ ] author
   - [ ] content
-  - [ ] vote count
+  - [ ] upvotes
+  - [ ] downvotes
 - [ ] storage
   - [ ] postgres
     - [x] users
