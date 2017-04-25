@@ -14,6 +14,7 @@ TODO list:
   - [ ] homepage: challenges + responses
     - [ ] welcome modal
   - [ ] account: your challenges/responses
+  - [ ] users page
 - [ ] user
   - [x] name (unique)
   - [x] email (unique)
