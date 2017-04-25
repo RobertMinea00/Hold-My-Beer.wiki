@@ -20,30 +20,35 @@ TODO list:
   - [x] email (unique)
   - [x] password (bcrypt hash)
   - [x] avatar (md5 hash)
+  - [x] creation time
   - [ ] id list for videos
 - [x] persistent user sessions
   - [x] database support
   - [x] app level support
-- [ ] challenge
-  - [ ] title + description
-  - [ ] response video ids
+- [ ] challenges
+  - [x] title
+  - [x] description
+  - [x] author id
+  - [x] upvotes
+  - [x] downvotes
+  - [x] creation time
   - [ ] comment thread
 - [ ] videos
   - [ ] id
-  - [ ] vote count
+  - [ ] upvotes
+  - [ ] downvotes
+  - [ ] comment thread
 - [ ] comment
   - [ ] author
   - [ ] content
   - [ ] vote count
-- [ ] avatar
-  - [ ] id (md5 hash of file)
 - [ ] storage
   - [ ] postgres
     - [x] users
     - [x] user sessions
     - [ ] video ids
     - [ ] avatar ids
-    - [ ] challenges
+    - [x] challenges
     - [ ] comments
   - [ ] filesystem
     - [ ] videos
