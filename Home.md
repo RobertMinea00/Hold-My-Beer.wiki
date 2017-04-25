@@ -55,8 +55,7 @@ TODO list:
   - [ ] postgres
     - [x] users
     - [x] user sessions
-    - [ ] video ids
-    - [ ] avatar ids
+    - [x] videos
     - [x] challenges
     - [ ] comments
   - [ ] filesystem
