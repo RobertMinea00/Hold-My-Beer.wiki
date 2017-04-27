@@ -1,13 +1,13 @@
 TODO list:  
 - [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
 - [x] planning
-- [ ] navbar
+- [x] navbar
   - [x] logo
   - [x] title
   - [x] my account(nickname)
   - [x] login/register link
   - [x] search bar
-  - [ ] create challenge
+  - [x] create challenge
 - [ ] content
   - [x] log in/register page
   - [ ] search result page
