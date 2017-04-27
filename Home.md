@@ -9,10 +9,11 @@ TODO list:
   - [x] search bar
   - [x] create challenge
 - [ ] content
+  - [ ] upvotes/downvotes
   - [x] log in/register page
   - [ ] search result page
   - [ ] homepage
-    - [ ] challenges
+    - [x] challenges
     - [ ] videos
     - [ ] welcome modal
   - [ ] account
