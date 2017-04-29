@@ -2,6 +2,7 @@ TODO list:
 - [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
 - [x] planning
 - [ ] language detection
+- [ ] https
 - [x] navbar
   - [x] logo
   - [x] title
