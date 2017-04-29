@@ -17,7 +17,7 @@ TODO list:
   - [x] create video response page
   - [ ] homepage
     - [x] challenges
-    - [ ] videos
+    - [ ] response videos
     - [ ] welcome modal
   - [ ] account
     - [ ] own challenges/responses
