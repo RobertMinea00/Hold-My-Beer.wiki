@@ -18,14 +18,13 @@ TODO list:
   - [x] create video response page
   - [ ] homepage
     - [x] challenges
-    - [ ] response videos
     - [ ] welcome modal
   - [ ] account
-    - [ ] own challenges/responses
+    - [ ] own challenges/responses/comments
     - [ ] settings
     - [ ] meta
   - [ ] users page
-    - [ ] user challenges/responses
+    - [ ] user challenges/responses/comments
     - [ ] meta (limited)
 - [x] user
   - [x] name (unique)
@@ -43,12 +42,14 @@ TODO list:
   - [x] upvotes
   - [x] downvotes
   - [x] creation time
+  - [ ] video response thumbnails
   - [ ] comment thread
 - [ ] videos
   - [x] author id
   - [x] upvotes
   - [x] downvotes
   - [x] creation time
+  - [ ] thumbnails
   - [ ] comment thread
 - [ ] comment
   - [ ] author
