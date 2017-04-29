@@ -13,6 +13,8 @@ TODO list:
   - [ ] upvotes/downvotes
   - [x] log in/register page
   - [ ] search result page
+  - [x] create challenge page
+  - [x] create video response page
   - [ ] homepage
     - [x] challenges
     - [ ] videos
@@ -24,13 +26,12 @@ TODO list:
   - [ ] users page
     - [ ] user challenges/responses
     - [ ] meta (limited)
-- [ ] user
+- [x] user
   - [x] name (unique)
   - [x] email (unique)
   - [x] password (bcrypt hash)
   - [x] avatar (md5 hash)
   - [x] creation time
-  - [ ] id list for videos
 - [x] persistent user sessions
   - [x] database support
   - [x] app level support
