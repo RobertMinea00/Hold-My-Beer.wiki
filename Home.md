@@ -64,4 +64,5 @@ TODO list:
     - [ ] comments
   - [ ] filesystem
     - [ ] videos
+    - [ ] video thumbnails
     - [ ] avatars
