@@ -50,7 +50,7 @@ TODO list:
   - [x] upvotes
   - [x] downvotes
   - [x] creation time
-  - [ ] thumbnails
+  - [x] thumbnails
   - [ ] comment thread
 - [ ] comment
   - [ ] author
@@ -65,6 +65,6 @@ TODO list:
     - [x] challenges
     - [ ] comments
   - [ ] filesystem
-    - [ ] videos
-    - [ ] video thumbnails
+    - [x] videos
+    - [x] video thumbnails
     - [ ] avatars
