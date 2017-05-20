@@ -43,7 +43,7 @@ TODO list:
   - [x] upvotes
   - [x] downvotes
   - [x] creation time
-  - [ ] video response thumbnails
+  - [x] video response thumbnails
   - [ ] comment thread
 - [ ] videos
   - [x] author id
