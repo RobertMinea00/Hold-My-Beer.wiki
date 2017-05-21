@@ -19,6 +19,7 @@ TODO list:
   - [x] create video response page
   - [ ] homepage
     - [x] challenges
+    - [x] video playback
     - [ ] welcome modal
   - [ ] account
     - [ ] own challenges/responses/comments
@@ -36,7 +37,7 @@ TODO list:
 - [x] persistent user sessions
   - [x] database support
   - [x] app level support
-- [ ] challenges
+- [x] challenges
   - [x] title
   - [x] description
   - [x] author id
@@ -44,19 +45,19 @@ TODO list:
   - [x] downvotes
   - [x] creation time
   - [x] video response thumbnails
-  - [ ] comment thread
-- [ ] videos
+- [x] videos
   - [x] author id
   - [x] upvotes
   - [x] downvotes
   - [x] creation time
   - [x] thumbnails
-  - [ ] comment thread
 - [ ] comment
   - [ ] author
   - [ ] content
   - [ ] upvotes
   - [ ] downvotes
+  - [ ] challenge comment thread
+  - [ ] video comment thread
 - [ ] storage
   - [ ] postgres
     - [x] users
