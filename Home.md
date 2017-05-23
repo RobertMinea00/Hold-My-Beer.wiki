@@ -71,7 +71,7 @@ TODO list:
     - [x] videos
     - [x] challenges
     - [ ] comments
-  - [ ] filesystem
+  - [x] filesystem
     - [x] videos
     - [x] video thumbnails
-    - [ ] avatars
+    - [x] avatars
