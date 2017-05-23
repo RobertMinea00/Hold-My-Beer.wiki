@@ -28,7 +28,7 @@ TODO list:
     - [x] own challenges/responses/comments
     - [x] change avatar
     - [x] change username
-    - [ ] change language
+    - [x] change language
     - [x] meta
   - [ ] users page
     - [ ] user challenges/responses/comments
