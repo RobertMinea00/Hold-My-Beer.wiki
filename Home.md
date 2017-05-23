@@ -1,6 +1,7 @@
 TODO list:
-- [ ] t2.micro AWS instance on EU Frankfurt (2.352 USD/week)
-- [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
+- [ ] deployment
+  - [ ] t2.micro AWS instance on EU Frankfurt (2.352 USD/week)
+  - [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
 - [ ] https support
   - [ ] app level support
   - [ ] SSL certificate (letsencrypt)
