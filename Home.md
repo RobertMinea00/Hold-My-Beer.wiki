@@ -37,6 +37,7 @@ TODO list:
   - [x] name (unique)
   - [x] email (unique)
   - [x] password (bcrypt hash)
+  - [x] persisted language selection
   - [x] avatar (md5 hash)
   - [x] creation time
 - [x] persistent user sessions
