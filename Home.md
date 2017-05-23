@@ -25,9 +25,11 @@ TODO list:
     - [X] infinite scrolling
     - [X] welcome modal
   - [ ] account
-    - [ ] own challenges/responses/comments
-    - [ ] settings
-    - [ ] meta
+    - [x] own challenges/responses/comments
+    - [x] change avatar
+    - [x] change username
+    - [ ] change language
+    - [x] meta
   - [ ] users page
     - [ ] user challenges/responses/comments
     - [ ] meta (limited)
