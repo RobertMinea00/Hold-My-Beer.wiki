@@ -26,11 +26,12 @@ TODO list:
     - [x] video playback
     - [X] infinite scrolling
     - [X] welcome modal
-  - [ ] account
+  - [x] account
     - [x] own challenges/responses/comments
     - [x] change avatar
     - [x] change username
     - [x] change language
+    - [x] logout button
     - [x] meta
   - [ ] users page
     - [ ] user challenges/responses/comments
