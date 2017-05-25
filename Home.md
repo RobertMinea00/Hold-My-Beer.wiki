@@ -33,9 +33,9 @@ TODO list:
     - [x] change language
     - [x] logout button
     - [x] meta
-  - [ ] users page
-    - [ ] user challenges/responses/comments
-    - [ ] meta (limited)
+  - [x] users page
+    - [x] user challenges/responses/comments
+    - [x] meta (limited)
 - [x] user
   - [x] name (unique)
   - [x] email (unique)
