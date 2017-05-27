@@ -18,7 +18,7 @@ TODO list:
 - [ ] content
   - [ ] upvotes/downvotes
   - [x] log in/register page
-  - [ ] search result page
+  - [x] search result page
   - [x] create challenge page
   - [x] create video response page
   - [X] homepage
