@@ -15,8 +15,8 @@ TODO list:
   - [x] login/register link
   - [x] search bar
   - [x] create challenge
-- [ ] content
-  - [ ] upvotes/downvotes
+- [x] content
+  - [x] upvotes/downvotes
   - [x] log in/register page
   - [x] search result page
   - [x] create challenge page
