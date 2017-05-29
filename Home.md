@@ -1,7 +1,7 @@
-- [ ] deployment
-  - [ ] t2.micro AWS instance on EU Frankfurt (2.352 USD/week)
-  - [ ] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
-  - [ ] test deploy in production env
+- [x] deployment
+  - [x] t2.micro AWS instance on EU Frankfurt (2.352 USD/week)
+  - [x] https://www.namecheap.com/domains/registration/results.aspx?domain=holdmybeer.website
+  - [x] test deploy in production env
 - [ ] https support
   - [ ] app level support
   - [ ] SSL certificate (letsencrypt)
